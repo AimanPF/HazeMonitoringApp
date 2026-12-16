@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "982542743444",
+    "project_id": "bci3363-hazeapp",
+    "storage_bucket": "bci3363-hazeapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:982542743444:android:dddaf4781da52f87d58181",
+        "android_client_info": {
+          "package_name": "com.umpsa.hazemonitor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-EiKH-pMb5wRb5ZjxLjcutEd_-QAsszY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
