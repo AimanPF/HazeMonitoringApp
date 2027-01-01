@@ -68,7 +68,7 @@ public class DashboardActivity extends AppCompatActivity {
         fetchCurrentGpsLocation();
 
         // 2. Listen to Firebase Realtime Database for the latest HazeRecord
-        databaseReference = FirebaseDatabase.getInstance().getReference("HazeRecords");
+        databaseReference = FirebaseDatabase.getInstance("https://bci3363-hazeapp-default-rtdb.asia-southeast1.firebasedatabase.app").getReference("HazeRecords");
         loadLatestHazeReading();
 
         // 3. View Measurement Details button (Explicit Intent)
